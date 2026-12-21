@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Excel Stock Sheet: Know Your Real Cost and Your Real Profit</title>
+<meta name="description" content="An Arabic stock and expenses sheet in Excel: quantities, reorder levels, stock value, profit and margin. Build it yourself step by step, or use a ready template.">
+<link rel="canonical" href="https://mia-team-eg.github.io/adawat-store/en-makhzoon.html">
+<link rel="alternate" hreflang="ar" href="https://mia-team-eg.github.io/adawat-store/ar-makhzoon.html">
+<link rel="alternate" hreflang="en" href="https://mia-team-eg.github.io/adawat-store/en-makhzoon.html">
+<link rel="alternate" hreflang="x-default" href="https://mia-team-eg.github.io/adawat-store/en-makhzoon.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Excel Stock Sheet: Know Your Real Cost and Your Real Profit">
+<meta property="og:description" content="An Arabic stock and expenses sheet in Excel: quantities, reorder levels, stock value, profit and margin. Build it yourself step by step, or use a ready template.">
+<meta property="og:url" content="https://mia-team-eg.github.io/adawat-store/en-makhzoon.html">
+<meta property="og:site_name" content="Adawat Tools">
+<meta name="twitter:card" content="summary">
+<style>
+:root{--ink:#1b1b1b;--muted:#5c5c5c;--accent:#0f5c4a;--bg:#fbfaf7;--card:#fff;--line:#e3e0d8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Tahoma,"Noto Sans Arabic","Helvetica Neue",Arial,sans-serif;line-height:1.75;font-size:17px}
+.wrap{max-width:780px;margin:0 auto;padding:22px 18px 60px}
+header.top{border-bottom:1px solid var(--line);padding:14px 0;margin-bottom:26px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+.brand{font-weight:700;color:var(--accent);text-decoration:none;font-size:18px}
+header.top nav a{color:var(--muted);text-decoration:none;font-size:14px;margin-inline-start:14px}
+h1{font-size:29px;line-height:1.35;margin:0 0 14px}
+h2{font-size:21px;margin:34px 0 10px}
+h3{font-size:17px;margin:20px 0 6px}
+p{margin:0 0 14px}
+ul,ol{padding-inline-start:22px;margin:0 0 16px}
+li{margin-bottom:9px}
+.lead{font-size:18px;color:#2b2b2b}
+.muted{color:var(--muted);font-size:15px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 18px 14px;margin:22px 0}
+.prod{border:1px solid var(--accent);border-radius:12px;padding:18px;margin:26px 0;background:#fff}
+.prod h3{margin-top:0;font-size:18px}
+.price{font-weight:700;color:var(--accent)}
+.btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;padding:11px 18px;border-radius:9px;font-weight:600;margin:10px 0 4px}
+.btn:hover{background:#0b4a3b}
+.faq dt{font-weight:600;margin-top:14px}
+.faq dd{margin:4px 0 0;color:#333}
+.rel a{color:var(--accent)}
+footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;font-size:14px;color:var(--muted)}
+footer a{color:var(--muted)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:620px){.grid{grid-template-columns:1fr}h1{font-size:24px}}
+.tag{display:inline-block;font-size:12px;color:var(--accent);border:1px solid var(--accent);border-radius:99px;padding:2px 9px;margin-inline-end:6px}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Excel stock sheet: from stock in a cupboard to numbers you can act on", "description": "An Arabic stock and expenses sheet in Excel: quantities, reorder levels, stock value, profit and margin. Build it yourself step by step, or use a ready template.", "inLanguage": "en", "datePublished": "2026-12-21", "dateModified": "2026-12-21", "author": {"@type": "Organization", "name": "Adawat Tools"}, "publisher": {"@type": "Organization", "name": "Adawat Tools"}, "mainEntityOfPage": "https://mia-team-eg.github.io/adawat-store/en-makhzoon.html"}, {"@type": "FAQPage", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "Can I use Google Sheets instead?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, the same formulas work. Sheets is easier on your phone, but shared editing needs attention so two people do not overwrite each other."}}, {"@type": "Question", "name": "A sheet or paid inventory software?", "acceptedAnswer": {"@type": "Answer", "text": "Under about 100 items in one location, the sheet is enough and faster. Software earns its place when you have several warehouses or several people editing at once."}}, {"@type": "Question", "name": "How do I account for shipping per item?", "acceptedAnswer": {"@type": "Answer", "text": "Divide the month's total shipping by the number of items or by weight, and put the result in an extra cost column. Even an estimate beats forgetting it."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Adawat Tools", "item": "https://mia-team-eg.github.io/adawat-store/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://mia-team-eg.github.io/adawat-store/"}, {"@type": "ListItem", "position": 3, "name": "Excel stock sheet: from stock in a cupboard to numbers you can act on", "item": "https://mia-team-eg.github.io/adawat-store/en-makhzoon.html"}]}, {"@type": "Product", "name": "شيت المخزون والمصاريف", "description": "ورقة مخزون بالكميات وحد الطلب وتنبيه النواقص", "brand": {"@type": "Brand", "name": "Adawat Tools"}, "offers": {"@type": "Offer", "price": "9", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://adawat.gumroad.com/l/bisuyg"}}, {"@type": "Product", "name": "Simple Stock Sheet (Excel, Arabic + English)", "description": "Stock in, stock out and balance", "brand": {"@type": "Brand", "name": "Adawat Tools"}, "offers": {"@type": "Offer", "price": "7", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://adawat.gumroad.com/l/gkhkiq"}}]}</script>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+<a class="brand" href="https://mia-team-eg.github.io/adawat-store/">Adawat Tools</a>
+<nav><a href="index.html">All guides</a><a href="https://adawat-tools.github.io/adawat/">Free tools</a><a href="ar-makhzoon.html">عربي</a></nav>
+</header>
+<main>
+<span class="tag">Guide</span>
+<h1>Excel stock sheet: from stock in a cupboard to numbers you can act on</h1>
+<p class="lead">Most small businesses are not losing money, they just do not know. They sell, buy again, and at the end there is no clear number for what the stock is worth, what the expenses are, and what the profit really is. A simple stock sheet fixes half of that, and the steps below build one in about half an hour.</p>
+
+<h2>The steps</h2>
+<ol><li>Make three sheets in one file: stock, expenses, summary. Keeping them apart lets you edit one without breaking the others.</li><li>In the stock sheet record: item name, code, quantity, cost price, sale price, reorder level. The reorder level is the quantity that tells you to buy again.</li><li>Add a calculated column for stock value: quantity times cost price. The total is the cash sitting in your stock, and you should see it every week.</li><li>In the expenses sheet log every expense with a date and a category: shipping, ads, packaging, commission, rent. Categories are how you find where the money leaks.</li><li>In the summary sheet connect revenue to expenses: revenue minus cost of goods minus running costs equals profit. Show the margin too, because profit in cash alone is misleading.</li><li>Build a reorder list: any item below its reorder level appears on its own. This is the part that saves you a full day every month.</li><li>Update the sheet once a week at a fixed time. The sheet will not run itself, but ten minutes every Friday is enough.</li></ol>
+
+<h2>Common mistakes</h2>
+<ul><li>Calculating profit as sale price minus cost price only, forgetting shipping, packaging and commission. You think you made 40 and you made 8.</li><li>Stock with no reorder level, so you discover the shortage when a customer orders.</li><li>Mixing household spending with business spending in the same file, so the summary shows a number that is not real.</li><li>Formulas so complicated you are afraid to touch them. A sheet you will not open is worth nothing.</li></ul>
+
+<h2>Ready-made files</h2>
+<p class="muted">If you would rather not build the file from scratch, these cover everything above.</p>
+<div class="prod">
+<h3>شيت المخزون والمصاريف</h3>
+<p class="price">$9 USD</p>
+<ul><li>ورقة مخزون بالكميات وحد الطلب وتنبيه النواقص</li><li>ورقة مصاريف شهرية بتصنيفات</li><li>ورقة ملخص بتحسب التكلفة والربح ونسبته</li></ul>
+<a class="btn" href="https://adawat.gumroad.com/l/bisuyg" rel="noopener">Get it on Gumroad</a>
+<p class="muted" style="margin-top:8px">Instant download after purchase, payment handled by Gumroad.</p>
+</div><div class="prod">
+<h3>Simple Stock Sheet (Excel, Arabic + English)</h3>
+<p class="price">$7 USD</p>
+<ul><li>Stock in, stock out and balance</li><li>Reorder flag per item</li><li>Arabic and English labels</li></ul>
+<a class="btn" href="https://adawat.gumroad.com/l/gkhkiq" rel="noopener">Get it on Gumroad</a>
+<p class="muted" style="margin-top:8px">Instant download after purchase, payment handled by Gumroad.</p>
+</div>
+
+<h2>Frequently asked</h2>
+<dl class="faq"><dt>Can I use Google Sheets instead?</dt><dd>Yes, the same formulas work. Sheets is easier on your phone, but shared editing needs attention so two people do not overwrite each other.</dd><dt>A sheet or paid inventory software?</dt><dd>Under about 100 items in one location, the sheet is enough and faster. Software earns its place when you have several warehouses or several people editing at once.</dd><dt>How do I account for shipping per item?</dt><dd>Divide the month&#x27;s total shipping by the number of items or by weight, and put the result in an extra cost column. Even an estimate beats forgetting it.</dd></dl>
+
+<h2>Other guides</h2>
+<ul class="rel"><li><a href="en-fatoura.html">Arabic invoice and quote templates: from first number to last payment</a></li><li><a href="en-tas3eer.html">Service pricing calculator: the rate below which you lose money</a></li><li><a href="en-wasf.html">Product description bank: 200 ready descriptions, and how to write your own</a></li><li><a href="en-notion.html">Notion CRM template: one page that answers three questions</a></li></ul>
+</main>
+<footer>
+<p>Digital products for small businesses: templates, bookkeeping and marketing in Arabic and English. Questions? <a href="https://wa.me/201016268490">WhatsApp</a>.</p>
+<p><a href="index.html">All guides</a> · <a href="https://adawat-tools.github.io/adawat/">Free tools</a> · <a href="ar-makhzoon.html">عربي</a></p>
+</footer>
+</div>
+</body>
+</html>
